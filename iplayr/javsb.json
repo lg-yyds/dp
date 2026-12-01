@@ -4,20 +4,20 @@
 "episode_flag":false,
 "landscape_flag":true,
 "referer":"https://jav.sb/",
-"user_agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15",
 "open_with_safari_flag":true,
 "cf_flag":true,
+	"user_agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15",
 "category": [{
 			"title": "最近更新",
 			"url0": "https://javsb.com/cn/javtype/new",
-			"url1": "https://javsb.com/cn/javtype/new?page=pg"
+			"url1": "https://javsb.com/cn/javtype/new?page={pg}"
 		}
 	],    
 "vod_node":"//div[contains(@class, 'thumbnail')]",
 "vod_info":"",
 "vod_score":"//span[contains(@class, 'absolute')]",
 "vod_title":"//img/@alt",
-"vod_image_id":"//video/@data-src",
+"vod_image_id":"//img/@src",
 "vod_image_regex":"",
 "vod_image_url":"{id}",
 "vod_link_id":"//a/@href",
@@ -35,7 +35,7 @@
 "search_url_other_page":"https://javsb.com/cn/search/{wd}?page={pg}",
 "search_vod_node":"//div[contains(@class, 'thumbnail')]",
 "search_vod_title":"//img/@alt",
-"search_vod_image_id":"//video/@data-src",
+"search_vod_image_id":"//img/@src",
 "search_vod_image_regex":"",
 "search_vod_image_url":"{id}",
 "search_vod_link_id":"//a/@href",
